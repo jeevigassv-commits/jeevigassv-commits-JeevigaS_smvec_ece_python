@@ -1,0 +1,110 @@
+1.
+a =int (input ("Enter the number"))
+b =float (input ("Enter the number"))
+print (a+b)
+o/p :
+Enter the number10
+Enter the number22.4
+32.4
+
+2.
+a =int (input ("Enter a:"))
+b =int (input ("Enter b:"))
+a,b=b,a
+print("a=",a)
+print("b=",b) 
+o/p:
+Enter a:22
+Enter b:66
+a= 66
+b= 22
+
+3.using TYPE 
+value = input ("Enter a value:")
+print("Data type :", type value:")
+
+4.Armstrong num:
+number = int(input("Enter a number:"))
+original = number 
+ digits = len(str (number))
+total =0 
+while number >0:
+digit = number % 10
+total += digit ** digits 
+number //= 10
+ if total == original :
+print ("Armstrong number")
+else 
+print ("No Armstrong number")
+
+5.LCM&GCD :
+a = int (input ("Enter first number:"))
+b = int (input("Enter second number :"))
+x =abs (a)
+y =abs (b)
+while y != 0:
+x,y = y,x % y
+gcd = x
+if a == 0 or b== 0:
+lcm =0
+else:
+lcm = abs (a*b)// gcd 
+
+6.binary number:
+
+number = int(input("Enter a number:"))
+binary = ""
+
+while number > 0:
+    digit = number % 2
+    binary = str(digit) + binary
+    number //= 2
+
+print("Binary number:", binary)
+
+7.count
+number =abs (int(input (Enter the number )))
+frequency =[0] * 10 
+if number == 0:
+frequency [0]=1
+while number >0:
+digit = number % 10
+frequency [digit]+= 1
+number //= 10
+for digit in range(10):
+if frequency [digit]>0:
+print (digit,":",frequency [digit])
+
+8.max&min
+number = abs(int(input("Enter a number:")))
+largest = 0
+smallest =9
+if number ==0
+largest = 0
+smallest = 0
+while number > 0:
+digit = number % 10
+if digit >largest :
+largest = digit
+if digit < smllest :
+smallest = digit
+number //=10
+print("Largest digit =", largest)
+print("smallest digit =", smallest)
+
+9.swap
+ numbers = input ("Enter the list :").split()
+fori in range (len(number)):
+number [i]= int (numbers[i])
+print ("Original list:", number)
+i=0
+while i<len(numbers) - 1:
+ tem = numbers[i +1]
+numbers[i]=numbers[i + 1]
+numbers[i + 1] = temp
+i += 2
+print ("swapped list:", number)
+
+
+ 
+

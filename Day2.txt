@@ -1,0 +1,99 @@
+1.operator:
+price = float(input("enter the number"))
+quantity =int(input("enter the number"))
+discount = float(input("enter the number" ))
+p = price*quantity
+d = p/discount
+print("Total price :",p)
+print("Discount :",d)
+print("Final amount:",p-d)
+
+2.
+s = int (input("Enter the seconds :"))
+h= s//3600
+r = s%3600
+m= r//60
+sec= r%60
+print ("hours:",h)
+print ("min:",m)
+print ("sec:",sec)
+
+3.
+mark = int (input( "Enter the mark:"))
+pass mark  = int (input( "Enter the pass mark:"))
+print("Passed:",mark >= pass mark )
+print(" distiction:" mark >= 90)
+print("Failed:",mark <pass mark)
+print("exartly 75:",mark == 75)
+print("not 100",mark != 100)
+
+4.logical [AND]:
+
+username = "student"
+password ="python123"
+
+eu = input("Enter username:")
+ep = input("Enter password:")
+
+uc = eu == username
+pc = ep == password
+
+login_success = uc and pc
+print("Username correct :", uc)
+print ("Password correct :", pc)
+print ("Login successful :", login_success)
+
+5.logical :
+
+mark = int (input("Enter your mark:"))
+si =input("Do you have a sport medal? (yes/No):")
+sm = si.lower() == "Yes"
+hm = mark >= 90
+eligible = hm or sm
+print("high mark:",hm)
+print("sport achievement:",sm)
+print("scholarship:",eligible)
+print("not eligible:",not eligible)
+
+6.assignment:
+
+b = int(input("Enter the amount:"))
+d = int (input("enter the amount:"))
+b += d
+print("total:",b )
+w = int (input("enter the amount:"))
+b -= w
+print("withdraw:",b)
+b *=2
+print("double:", b)
+b//=2
+print("division:", b )
+
+7.
+a=[10,20,30]
+b=[10,20,30]
+print ("Equal valued:", a==b)
+print ("Same object:", a is b)
+print ("Different Object:"a is not b)
+
+8.
+marks = [78,85,92,67]
+ print (85 in marks)
+print(100 in marks)
+print(100 not in makrs)
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
