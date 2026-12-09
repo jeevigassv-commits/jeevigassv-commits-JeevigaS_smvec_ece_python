@@ -1,0 +1,94 @@
+1.
+word = input()
+vowels =0
+consonants =0
+for ch in word:
+    if ch.isalpha():
+        if ch.lower()in"aeiou":
+            vowels += 1
+        else:
+            consonants +=1
+print("Vowels:",vowels)
+print("Consonants:", consonants)
+
+2.
+word = input()
+found = False
+for ch in word :
+    if word.count(ch) == 1:
+        print(ch)
+        found = True
+        break
+if not found:
+    print("No Unique character")
+3.
+word = input()
+result = ""
+for i in word:
+    if i not in result:
+        result += i
+print(result)
+
+4.
+word = input()
+result = ""
+for i in word:
+    if i.isupper():
+        result += i.lower()
+    else:
+        result += i.upper()
+print(result)
+
+5.
+s = input()
+letter=0
+digit =0
+special=0
+space=0
+for i in s:
+    if i.isalpha():
+        letter += 1
+    elif i.isdigit():
+        digit += 1
+    elif i.isspecial():
+        special += 1
+    else:
+        space += 1
+print("Alphabets:",letter)
+print("Digits:",digit)
+print("Special Character",special)
+print("Space:",space)
+         
+        
+6.
+name =input()
+words = name.split()
+result =""
+for word in words:
+    result += word[0].upper() +"."
+print(result[:-1])7.
+
+7.
+name =input()
+words = name.split()
+result =""
+for i in words:
+    print(i[::-1],end=" ")
+
+8.
+name =input()
+words = name.split()
+longest =""
+for i in words:
+    if len(i) >len(longest):
+        longest = i
+print("Longest word:",longest)
+ 9.
+n = int(input("Enter the no. of rows :"))
+for i in range (o,n):
+    for j in range(0,n):
+        if j==0 or i+j:
+            print("*",end=" ")
+        else:
+            print(" ", end=" ")
+
