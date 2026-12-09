@@ -1,0 +1,118 @@
+12.
+n =int(input("Enter the number:"))
+t = int(input())
+n = abs(n)
+count = 0
+if n == 0 and t == 0:
+    count = 1
+while n>0:
+    digit = n % 10
+    if digit == t:
+        count +=1
+    n//=10
+print(count)
+
+13. 
+n = int(input())
+o =n
+t=0
+while n>0 :
+  digit =n % 10
+  t+=digit
+  n//+10
+if o >0 and o % t == 0:
+    print("Harshad number")
+else:
+    print("not Harshad number")
+14.
+num = int(input())
+count = 0
+num = 2
+while count < num:
+    prime = True
+    for i in range(2 , num):
+        if num % i == 0:
+            prime = False
+            break
+        if prime:
+            count +=1
+            num +=1
+print(num-1)
+ 18.
+n= int(input())
+i=2
+while n>1:
+    if n % 1==0:
+        print(i,end="")
+        n //=i
+    else:
+        i+=1
+19.
+n= int(input())
+c =n+1
+while True:
+    temp = c
+    r=0
+    while temp >0:
+        digit = temp % 10
+        r = r * 10 + digit
+        temp //=10
+    if c == r:
+        print(c)
+        break
+    c+=1
+
+Nested looping
+
+20.Right angle triangle
+for i in range(1,4):
+    for j in range(1,i+1):
+        print("*",end=" ")
+    print()
+
+21.left angle triangle
+n=int(input())
+for i in range(1,n+1):
+    for j in range(n-1):
+        print(" ",end=" ")
+    for j in range(i):
+        print("*",end=" ")
+    print()
+22.
+n=5
+for i in range(n):
+    for j in range(n):
+        if j>=i:
+            print("*",end=" ")
+        else:
+             print(" " ,end=" ")
+    print()
+23.
+n=5
+for i in range(n):
+    for j in range(2*n-1):
+        if n-i-1<=j<=n+i-1:
+            print("*",end=" ")
+        else:
+             print(" " ,end=" ")
+    print()
+
+border
+
+24. 
+n = 5
+for i in range(n):
+    for j in range(n):
+        if i == 0 or j == 0 or i == n-1 or j == n-1:
+            print("*", end=" ")
+        else:
+            print(" ", end=" ")
+    print()
+25.
+for i in range (7):
+    for j in range(7):
+        if (((j == 0 or j == 6) and i != 0) or (i == 0and 0<j<6) or (i == 3)):
+            print("*",end=" ")
+        else:
+            print(" ",end=" ")
+    print()

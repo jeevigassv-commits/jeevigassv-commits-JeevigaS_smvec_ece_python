@@ -1,0 +1,218 @@
+1.
+balance = 10,000
+w=int(input("Enter the withdrawal amount:"))
+
+if w>0 and balance<=w %500==0:
+ print("withdrawal is possible")
+else:
+ print("withdrawal is not possible")
+
+2.
+m= int (input("enter maths mark"))
+s= int (input("enter science mark"))
+a= (m+s)/2
+if m>=80 and s>=80 and a>=85:
+ print("eligible")
+else:
+ print("not eligible")
+
+3.
+a = int(input("Enter the  bill amount"))
+if a>2000:
+ discount = 500
+ print("Discount:", discount)
+ print(" final bill:",(a-discount))
+elif a>5000:
+ discount = 1000
+ print("Discount:", discount)
+ print(" final bill:",(a-discount))
+elif a>10000:
+ discount = 2000
+ print("Discount:", discount)
+ print(" final bill:",(a-discount))
+else:
+ print("no discount")
+
+4.
+e = int(input("Enter the  bill amount"))
+if e<=100:
+elif bill = e*2:
+elif bill = e*2+(e-100)*3:
+else :
+bill = 100 *2+100*3+e-200+5
+print("electricty bill: ")
+
+
+condition statement:
+1.
+a = int(input("Entr the percentage"))
+if a>=70:
+    print("cleared")
+    print("interveiw ended")
+2.
+amount = 2000
+if amount>=2000:
+     print("pament successful")
+else:
+    print("insuffecent pament")
+ 
+3.
+p = int (input ("enter code"))
+d= len(str(p))
+if d==8:
+print("password accepted")
+else:
+print("not accepted")
+
+4.
+a = int (input("Enter the acceuracy"))
+if a>=90:
+ print("perfect AI")
+elif a>=80:
+ print("good AI")
+elif a>=64:
+ print("Average AI")
+else:
+ print("need improvement") 
+ 
+5.
+a = int(input("enter amount"))
+if a==18000:
+ print("premium")
+elif a==10000:
+ print("diamond") 
+elif a==7500:
+ print("platinum")
+elif a==5000:
+ print("gold")
+elif  a==2000:
+ print("silver")
+else:
+ print("insufficient ")
+6.
+u = input("Enter the username: ")
+p = input("Enter the password: ")
+
+if u == "student":
+    if p == "student@123":
+        print("Login successful")
+    else:
+        print("Password incorrect")
+else:
+    print("Username incorrect")
+7.
+a= input("click the parameter")
+match a:
+    case "home":
+        print("home page opened")
+    case "profile":
+        print("profile page opened")
+    case "reels":
+        print("opening reels")
+    case "Message":
+        print("opening message")
+    case _ :
+        print("try again")
+8.
+h= input("Enter the condition")
+match h:
+    case "a":
+        print("critical")
+    case "b":
+        print("highly practicing")
+    case "c":
+        print("normal")
+    case "d":
+        print("general")
+    case _ :
+        print("enter correct category")
+15 questions :
+1.
+a = int (input("enter the amouunt"))
+if a>=10000:
+    discount = 2000
+    print("Discount",discount)
+    print("amount",a-discount)
+elif a>=5000:
+    discount = 1000
+    print("Discount",discount)
+    print("amount",a-discount)
+
+elif a>=2000:
+    discount = 500
+    print("Discount",discount)
+    print("amount",a-discount)
+else:
+    print("no discount")
+2.
+m=75
+e=55
+t=77
+s=77
+sc=85
+total=m+e+t+s+sc
+print("Total makr:",total)
+a=(total)/5
+print("Average:",a)
+if a>=90:
+    print("grad A")
+elif a>=80:
+    print("grad B")
+elif a>=70:
+    print("grad C")
+elif a>=60:
+    print("grad D")
+else:
+    print("fail")
+
+4.u= int(input("Enter "))
+if u==100:
+    print("Bill:",u*2)
+elif u<=200:
+    print("Bill:",u*3)
+elif u<=300:
+    print("Bill:", u*5)
+else:
+    print("Bill:", u*7)
+5.
+salary = int(input("Enter the employee salary: "))
+experience =int(input("Enter years of experience: "))
+
+if experience > 10:
+    bonus = salary * 20 / 100
+elif experience >= 6:
+    bonus = salary * 15 / 100
+elif experience >= 3:
+    bonus = salary * 10 / 100
+else:
+    bonus = salary * 5 / 100
+
+final_salary = salary + bonus
+
+print("Bonus amount:", bonus)
+print("Final salary:", final_salary)
+
+7.
+y = int (input("enter year"))
+if y%4==0:
+    print("leap year")
+else:
+    print("not leap year")
+8.
+h= input("Traffic management:")
+match h:
+    case "red":
+        print("stop")
+    case "yellow":
+        print("ready")
+    case "green":
+        print("go")
+    case _ :
+        print("invalied")
+
+
+
+
+
+
+ 
