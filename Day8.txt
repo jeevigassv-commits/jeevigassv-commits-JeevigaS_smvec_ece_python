@@ -1,0 +1,362 @@
+1.
+numbers = [10, 20, 10, 30, 20, 40, 50, 30]
+result = []
+for i in numbers:
+    if i not in result:
+        result.append(i)
+print(result)
+
+2.
+numbers = [45, 90, 67, 90, 34, 78, 67]
+unique = []
+for i in numbers:
+    if i not in unique:
+        unique.append(i)
+unique.sort()
+print(unique[-2])
+
+3.
+numbers = [-10, 20, 0, -5, 30, -15, 0, 8]
+positive = []
+negative = []
+zero = []
+for i in numbers:
+    if i > 0:
+        positive.append(i)
+    elif i < 0:
+        negative.append(i)
+    else:
+        zero.append(i)
+print("Positive:", positive)
+print("Negative:", negative)
+print("Zero:", zero)
+
+4.
+numbers = [10, 20, 30, 40, 50, 60]
+result = numbers[-2:] + numbers[:-2]
+print(result)
+
+5.
+a = [10, 20, 30, 40, 20]
+b = [30, 40, 50, 60, 30]
+
+result = []
+
+for i in a:
+    if i in b and i not in result:
+        result.append(i)
+
+print(result)
+
+6.
+numbers = [12, 15, 18, 21, 24, 27, 30, 33]
+even = 0
+odd = 0
+for i in numbers:
+    if i % 2 == 0:
+        even += 1
+    else:
+        odd += 1
+print("Even:", even)
+print("Odd:", odd)
+
+7.
+employee = ("Arun", 101, 30000)
+name, emp_id, salary = employee
+salary = salary + (salary * 10 / 100)
+new_employee = (name, emp_id, salary)
+print(new_employee)
+
+8.
+a = [1, 3, 5, 7]
+b = [2, 4, 6, 8]
+result = []
+for i in range(len(a)):
+    result.append(a[i])
+    result.append(b[i])
+print(result)
+
+9.
+marks = [
+    [70, 80, 90],
+    [85, 75, 80],
+    [90, 95, 85]
+]
+
+max_total = 0
+row_no = 0
+for i in range(len(marks)):
+    total = sum(marks[i])
+    if total > max_total:
+        max_total = total
+        row_no = i + 1
+print("Row:", row_no)
+print("Total:", max_total)
+
+11.
+data = [4, 2, 4, 3, 2, 4, 5, 3, 2]
+visited = []
+for i in data:
+    if i not in visited:
+        count = 0
+        for j in data:
+            if i == j:
+                count += 1
+        print(i, "->", count)
+        visited.append(i)
+
+12.
+numbers = [1, 2, 4, 6, 7, 10]
+missing = []
+for i in range(1, 11):
+    if i not in numbers:
+        missing.append(i)
+print(missing)
+
+13.
+numbers = [16, 17, 4, 3, 5, 2]
+leaders = []
+for i in range(len(numbers)):
+    flag = True
+    for j in range(i + 1, len(numbers)):
+        if numbers[j] > numbers[i]:
+            flag = False
+            break
+    if flag:
+        leaders.append(numbers[i])
+print(leaders)
+
+14.
+numbers = [0, 5, 0, 3, 8, 0, 2, 9]
+result = []
+for i in numbers:
+    if i != 0:
+        result.append(i)
+for i in numbers:
+    if i == 0:
+        result.append(i)
+print(result)
+
+15.
+numbers = [1, 2, 3, 1, 2, 3, 4, 0, 5]
+current = [numbers[0]]
+longest = []
+for i in range(1, len(numbers)):
+    if numbers[i] > numbers[i - 1]:
+        current.append(numbers[i])
+    else:
+        if len(current) > len(longest):
+            longest = current
+        current = [numbers[i]]
+if len(current) > len(longest):
+    longest = current
+print(longest)
+
+16.
+numbers = [2, 7, 11, 15, 3, 6]
+target = 9
+for i in range(len(numbers)):
+    for j in range(i + 1, len(numbers)):
+        if numbers[i] + numbers[j] == target:
+            print((numbers[i], numbers[j]))
+
+17.
+matrix = [
+    [1, 2, 3],
+    [4, 5, 6],
+    [7, 8, 9]
+]
+n = len(matrix)
+result = []
+for i in range(n):
+    row = []
+    for j in range(n - 1, -1, -1):
+        row.append(matrix[j][i])
+    result.append(row)
+print(result)
+
+18.
+matrix = [
+    [5, 3, 8],
+    [1, 7, 4],
+    [9, 2, 6]
+]
+primary = 0
+secondary = 0
+n = len(matrix)
+for i in range(n):
+    primary += matrix[i][i]
+    secondary += matrix[i][n - 1 - i]
+difference = abs(primary - secondary)
+print("Primary:", primary)
+print("Secondary:", secondary)
+print("Difference:", difference)
+
+19.
+data = [[1, 2], [3, 4, 5], [6], [7, 8]]
+result = []
+for i in data:
+    for j in i:
+        result.append(j)
+print(result)
+
+20.
+matrix = [
+    [1, 2, 3],
+    [4, 5, 6]
+]
+result = []
+for i in range(len(matrix[0])):
+    row = []
+    for j in range(len(matrix)):
+        row.append(matrix[j][i])
+    result.append(row)
+print(result)
+
+21.
+numbers = [4, 4, 2, 2, 2, 3, 3, 5]
+visited = []
+frequency = []
+for i in numbers:
+    if i not in visited:
+        count = numbers.count(i)
+        frequency.append((i, count))
+        visited.append(i)
+frequency.sort(key=lambda x: x[1], reverse=True)
+print(frequency[1][0])
+
+22.
+numbers = [10, 20, 30, 40, 50, 60, 70, 80]
+result = []
+for i in range(0, len(numbers), 3):
+    result.append(numbers[i:i+3])
+print(result)
+
+23.
+a = [1, 2, 2, 3, 4]
+b = [4, 3, 2, 1, 2]
+if len(a) == len(b):
+    flag = True
+    for i in a:
+        if a.count(i) != b.count(i):
+            flag = False
+            break
+else:
+    flag = False
+print(flag)
+
+24.
+a = [10, 20, 30, 40, 50]
+b = [20, 30, 50, 60]
+c = [5, 20, 30, 50]
+result = []
+for i in a:
+    if i in b and i in c and i not in result:
+        result.append(i)
+print(result)
+
+25.
+students = [
+    ["Arun", 80, 75, 90],
+    ["Bala", 95, 85, 80],
+    ["Kumar", 70, 90, 85]
+]
+for i in students:
+    i.append(i[1] + i[2] + i[3])
+for i in range(len(students)):
+    for j in range(i + 1, len(students)):
+        if students[j][4] > students[i][4]:
+            students[i], students[j] = students[j], students[i]
+for i in students:
+    print(i[0], i[4])
+
+26.
+numbers = [12, 45, 7, 89, 23, 56]
+small = numbers[0]
+large = numbers[0]
+for i in numbers:
+    if i < small:
+        small = i
+    if i > large:
+        large = i
+difference = large - small
+print(difference)
+
+27.
+a = [2, 8, 15, 20]
+b = [1, 5, 10, 18, 25]
+result = []
+i = 0
+j = 0
+while i < len(a) and j < len(b):
+    if a[i] < b[j]:
+        result.append(a[i])
+        i += 1
+    else:
+        result.append(b[j])
+        j += 1
+while i < len(a):
+    result.append(a[i])
+    i += 1
+while j < len(b):
+    result.append(b[j])
+    j += 1
+print(result)
+
+28.
+names = ["Arun", "Bala", "Kumar", "Deepak"]
+marks = [85, 95, 85, 70]
+students = list(zip(names, marks))
+students.sort(key=lambda x: x[1], reverse=True)
+for i, (name, mark) in enumerate(students, 1):
+    print(i, name, mark)
+
+29.
+matrix = [
+    [3, 1, 4],
+    [6, 5, 2],
+    [8, 7, 9]
+]
+found = False
+for i in range(len(matrix)):
+    small = min(matrix[i])
+    col = matrix[i].index(small)
+    largest = True
+    for j in range(len(matrix)):
+        if matrix[j][col] > small:
+            largest = False
+            break
+    if largest:
+        print("Saddle Point:", small)
+        found = True
+        break
+if not found:
+    print("No Saddle Point")
+
+30.
+inventory = [
+    ["Laptop", 5, 50000],
+    ["Mouse", 20, 500],
+    ["Keyboard", 10, 1200]
+]
+inventory.append(["Monitor", 8, 8000])
+for i in inventory:
+    if i[0] == "Mouse":
+        i[1] = 25
+for i in inventory:
+    if i[0] == "Keyboard":
+        inventory.remove(i)
+        break
+print("INVENTORY")
+for i in range(len(inventory)):
+    print(i + 1, inventory[i][0], inventory[i][1], inventory[i][2])
+total = 0
+for i in inventory:
+    total += i[1] * i[2]
+print("Total Value:", total)
+highest = inventory[0]
+for i in inventory:
+    if i[2] > highest[2]:
+        highest = i
+print("Highest Price Product:", highest[0])
+
